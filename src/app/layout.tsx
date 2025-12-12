@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { JetBrains_Mono } from "next/font/google";
 import "./globals.css";
+import { Provider } from "@/components/provider";
 
 const jetbrainMono=JetBrains_Mono({
   variable: "--font-jetbrain-mono",
@@ -22,7 +23,10 @@ export default function RootLayout({
       <body
         className={`${jetbrainMono.variable} antialiased`}
       >
+        <Provider>
         {children}
+        </Provider>
+          
       </body>
     </html>
   );
