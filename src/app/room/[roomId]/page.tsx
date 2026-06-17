@@ -166,7 +166,7 @@ const Page=()=>{
 
                {messages?.messages.map((msg)=>(
                     
-                    <div key={msg.id} className="flex flex-col items-center">
+                    <div key={msg.id} className={`flex flex-col ${msg?.sender === username ? "items-end" : "items-start"}`}>
                          <div className="max-w-[80%] group">
                               <div className="flex items-baseline gap-3 mb-1">
                                    <span className={`text-xs font-bold ${

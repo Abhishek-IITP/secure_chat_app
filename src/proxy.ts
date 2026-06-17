@@ -22,7 +22,7 @@ export const proxy = async(req: NextRequest)=>{
           return NextResponse.next();
      }
 
-     if(meta.connected.length>=3){
+     if(meta.connected.length>=5){
           return NextResponse.redirect(new URL("/?error=room-is-already-full", req.url))
      }
 
